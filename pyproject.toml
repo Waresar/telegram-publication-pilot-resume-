@@ -1,0 +1,5 @@
+[project]
+name = "telegram-publication-pilot"
+version = "0.1.0"
+description = "A dependency-free Python/SQLite workflow reliability pilot"
+requires-python = ">=3.10"
